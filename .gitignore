@@ -1,3 +1,23 @@
+# dependencies
 node_modules/
+
+# production
 dist/
+build/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editor
+.vscode/
+.idea/
+
+# system
+.DS_Store
+Thumbs.db
+
+# environment
 .env
+.env.*
