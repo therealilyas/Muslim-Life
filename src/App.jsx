@@ -864,7 +864,7 @@ export default function MuslimApp() {
 
   const renderDuas = () => (
     <div className="space-y-6">
-      <div className={`${colors.card} backdrop-blur-xl rounded-2xl p-6 ${colors.border} border-2 shadow-xl`}>
+      {/* <div className={`${colors.card} backdrop-blur-xl rounded-2xl p-6 ${colors.border} border-2 shadow-xl`}>
         <h2 className={`text-3xl font-bold mb-6 ${colors.text}`}>{t.duas}</h2>
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -879,7 +879,7 @@ export default function MuslimApp() {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
 
       <div className={`${colors.card} backdrop-blur-xl rounded-2xl p-6 ${colors.border} border-2 shadow-xl`}>
         <h3 className={`text-2xl font-bold mb-4 ${colors.text} flex items-center gap-3`}>
